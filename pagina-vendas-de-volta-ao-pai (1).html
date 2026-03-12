@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>De Volta ao Pai — Guia de Oração e Intercessão</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --gold: #C8A96E;
+    --gold-light: #E8D5A8;
+    --dark: #1a1208;
+    --brown: #2a1f0e;
+    --cream: #F7F2E8;
+    --cream2: #EDE5D0;
+    --text: #3d3022;
+    --text-muted: #7a6a52;
+  }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Lato', sans-serif; background: var(--cream); color: var(--text); overflow-x: hidden; }
+
+  .hero {
+    background: var(--brown);
+    position: relative;
+    overflow: hidden;
+    padding: 70px 24px 80px;
+    text-align: center;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(0deg, rgba(200,169,110,0.04) 0px, rgba(200,169,110,0.04) 1px, transparent 1px, transparent 40px),
+    repeating-linear-gradient(90deg, rgba(200,169,110,0.04) 0px, rgba(200,169,110,0.04) 1px, transparent 1px, transparent 40px);
+  }
+  .hero-badge {
+    display: inline-block;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    padding: 6px 18px;
+    margin-bottom: 28px;
+    position: relative;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 7vw, 72px);
+    font-weight: 900;
+    color: #fff;
+    line-height: 1.05;
+    position: relative;
+    margin-bottom: 10px;
+  }
+  .hero h1 span { color: var(--gold); }
+  .hero-sub {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: clamp(16px, 2.5vw, 22px);
+    color: var(--gold-light);
+    margin-bottom: 32px;
+    position: relative;
+  }
+  .hero-desc {
+    max-width: 600px;
+    margin: 0 auto 44px;
+    font-size: 17px;
+    color: rgba(247,242,232,0.8);
+    line-height: 1.8;
+    font-weight: 300;
+    position: relative;
+  }
+  .hero-desc strong { color: #fff; font-weight: 700; }
+  .btn-main {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--dark);
+    font-family: 'Lato', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 18px 48px;
+    text-decoration: none;
+    position: relative;
+    transition: background 0.2s, transform 0.15s;
+    cursor: pointer;
+    border: none;
+  }
+  .btn-main:hover { background: #d4b87a; transform: translateY(-2px); }
+  .btn-price { display: block; margin-top: 10px; font-size: 13px; color: var(--gold-light); letter-spacing: 1px; position: relative; }
+
+  .verse-band { background: var(--gold); padding: 20px 24px; text-align: center; }
+  .verse-band p { font-family: 'Playfair Display', serif; font-style: italic; font-size: clamp(13px, 2vw, 16px); color: var(--dark); max-width: 700px; margin: 0 auto; }
+  .verse-band span { display: block; font-style: normal; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; margin-top: 4px; color: #6b4e1a; }
+
+  section { padding: 72px 24px; max-width: 860px; margin: 0 auto; }
+  .section-label { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
+  h2 { font-family: 'Playfair Display', serif; font-size: clamp(26px, 4vw, 40px); font-weight: 700; color: var(--dark); line-height: 1.2; margin-bottom: 20px; }
+  h2 em { color: var(--gold); font-style: normal; }
+  .lead { font-size: 18px; line-height: 1.85; color: var(--text); font-weight: 300; max-width: 680px; }
+  .lead strong { font-weight: 700; color: var(--dark); }
+
+  .forwhom-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 36px; }
+  .forwhom-card { background: var(--cream2); border-left: 3px solid var(--gold); padding: 20px 22px; }
+  .forwhom-card p { font-size: 15px; line-height: 1.7; color: var(--text); }
+  .forwhom-card p::before { content: '✦ '; color: var(--gold); font-size: 12px; }
+
+  .inside-bg { background: var(--dark); padding: 72px 24px; }
+  .inside-inner { max-width: 860px; margin: 0 auto; }
+  .inside-bg .section-label { color: var(--gold); }
+  .inside-bg h2 { color: #fff; }
+  .chapters { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 36px; }
+  .chapter-item { border: 0.5px solid rgba(200,169,110,0.3); padding: 18px 20px; display: flex; gap: 14px; align-items: flex-start; }
+  .chapter-num { font-family: 'Playfair Display', serif; font-size: 28px; font-weight: 900; color: rgba(200,169,110,0.25); line-height: 1; flex-shrink: 0; }
+  .chapter-text strong { display: block; font-size: 14px; font-weight: 700; color: var(--gold-light); margin-bottom: 4px; }
+  .chapter-text span { font-size: 12px; color: rgba(247,242,232,0.5); line-height: 1.5; }
+
+  .testimonials-bg { background: var(--cream2); padding: 72px 24px; }
+  .testimonials-inner { max-width: 860px; margin: 0 auto; }
+  .testi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 40px; }
+  .testi-card { background: var(--cream); padding: 28px 24px; border-top: 2px solid var(--gold); }
+  .testi-card blockquote { font-family: 'Playfair Display', serif; font-style: italic; font-size: 15px; line-height: 1.8; color: var(--text); margin-bottom: 16px; }
+  .testi-author { font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); }
+  .testi-city { font-size: 11px; color: var(--text-muted); margin-top: 2px; }
+
+  .bonus-list { list-style: none; margin-top: 32px; display: flex; flex-direction: column; gap: 14px; }
+  .bonus-list li { display: flex; align-items: flex-start; gap: 14px; font-size: 16px; line-height: 1.6; color: var(--text); }
+  .bonus-list li::before { content: '✝'; color: var(--gold); font-size: 14px; flex-shrink: 0; margin-top: 3px; }
+  .bonus-list li strong { color: var(--dark); }
+
+  .cta-section { background: var(--brown); padding: 80px 24px; text-align: center; position: relative; overflow: hidden; }
+  .cta-section::before { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(45deg, rgba(200,169,110,0.03) 0px, rgba(200,169,110,0.03) 1px, transparent 1px, transparent 28px); }
+  .cta-section h2 { color: #fff; position: relative; max-width: 600px; margin: 0 auto 16px; }
+  .cta-section .lead { color: rgba(247,242,232,0.75); max-width: 520px; margin: 0 auto 40px; position: relative; }
+  .price-block { position: relative; margin-bottom: 32px; }
+  .price-from { font-size: 13px; color: rgba(200,169,110,0.6); letter-spacing: 1px; text-transform: uppercase; text-decoration: line-through; margin-bottom: 4px; }
+  .price-main { font-family: 'Playfair Display', serif; font-size: 56px; font-weight: 900; color: var(--gold); line-height: 1; }
+  .price-main sup { font-size: 24px; vertical-align: top; margin-top: 10px; display: inline-block; }
+  .price-note { font-size: 12px; color: rgba(247,242,232,0.45); margin-top: 6px; letter-spacing: 1px; }
+  .guarantee { display: inline-flex; align-items: center; gap: 12px; border: 1px solid rgba(200,169,110,0.3); padding: 14px 24px; margin-top: 28px; position: relative; }
+  .guarantee-icon { font-size: 28px; color: var(--gold); }
+  .guarantee-text { text-align: left; font-size: 13px; color: rgba(247,242,232,0.65); line-height: 1.5; }
+  .guarantee-text strong { display: block; color: var(--gold-light); font-size: 14px; margin-bottom: 2px; }
+
+  .faq-list { margin-top: 36px; display: flex; flex-direction: column; gap: 0; }
+  .faq-item { border-bottom: 0.5px solid rgba(200,169,110,0.3); padding: 20px 0; }
+  .faq-item:first-child { border-top: 0.5px solid rgba(200,169,110,0.3); }
+  .faq-q { font-family: 'Playfair Display', serif; font-size: 17px; font-weight: 700; color: var(--dark); margin-bottom: 10px; }
+  .faq-a { font-size: 15px; line-height: 1.75; color: var(--text-muted); font-weight: 300; }
+
+  footer { background: var(--dark); padding: 32px 24px; text-align: center; }
+  footer p { font-size: 12px; color: rgba(247,242,232,0.3); letter-spacing: 1px; }
+  footer .gold-text { color: var(--gold); font-family: 'Playfair Display', serif; font-size: 18px; display: block; margin-bottom: 10px; }
+
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+  .hero > * { animation: fadeUp 0.7s ease both; }
+  .hero-badge { animation-delay: 0.1s; }
+  .hero h1 { animation-delay: 0.2s; }
+  .hero-sub { animation-delay: 0.3s; }
+  .hero-desc { animation-delay: 0.4s; }
+  .hero .btn-main { animation-delay: 0.5s; }
+
+  @media (max-width: 600px) {
+    .hero { padding: 50px 20px 60px; }
+    section { padding: 52px 20px; }
+    .inside-bg, .testimonials-bg, .cta-section { padding: 52px 20px; }
+    .price-main { font-size: 44px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-badge">Ebook Digital · Entrega Imediata</div>
+  <h1>De Volta<br>ao <span>Pai</span></h1>
+  <p class="hero-sub">Guia de Oração e Intercessão</p>
+  <p class="hero-desc">
+    O guia completo para <strong>pais e avós</strong> que desejam ver seus filhos e netos retornarem a Jesus.
+    Com <strong>orações poderosas</strong>, dicas práticas e um <strong>plano de 30 dias</strong> de intercessão.
+  </p>
+  <a href="SEU_LINK_CAKTO_AQUI" class="btn-main">QUERO MEU GUIA AGORA</a>
+  <span class="btn-price">Por apenas R$ 19,90 · Acesso imediato</span>
+</div>
+
+<div class="verse-band">
+  <p>"Instrui a criança no caminho em que deve andar, e mesmo quando envelhecer não se desviará dele."</p>
+  <span>— Provérbios 22:6</span>
+</div>
+
+<section>
+  <p class="section-label">Este guia é para você se...</p>
+  <h2>Seu coração chora<br>por <em>alguém que se afastou</em></h2>
+  <p class="lead">Talvez seu filho ou filha — aquele mesmo que você levava nos braços para a igreja — hoje já não queira mais saber de Deus. Talvez um neto amado se afastou da fé e você não sabe mais o que fazer. <strong>Este guia foi criado especialmente para você.</strong></p>
+  <div class="forwhom-grid">
+    <div class="forwhom-card"><p>Mães e pais que choram em oração pelo filho que se afastou de Deus</p></div>
+    <div class="forwhom-card"><p>Avós que agonizam vendo os netos crescerem longe da fé</p></div>
+    <div class="forwhom-card"><p>Pais que não sabem mais como abordar o tema sem criar conflito</p></div>
+    <div class="forwhom-card"><p>Quem já tentou de tudo e sente que Deus não está ouvindo suas orações</p></div>
+    <div class="forwhom-card"><p>Famílias que querem restaurar o relacionamento com filhos afastados da igreja</p></div>
+    <div class="forwhom-card"><p>Intercessores que desejam orar com mais fé, direção e especificidade</p></div>
+  </div>
+</section>
+
+<div class="inside-bg">
+  <div class="inside-inner">
+    <p class="section-label">O que você vai encontrar</p>
+    <h2>Tudo que você precisa<br>para interceder com fé</h2>
+    <div class="chapters">
+      <div class="chapter-item"><div class="chapter-num">01</div><div class="chapter-text"><strong>O Coração do Filho Pródigo</strong><span>Entenda por que seu filho se afastou e como criar as condições para o retorno</span></div></div>
+      <div class="chapter-item"><div class="chapter-num">02</div><div class="chapter-text"><strong>O Poder da Intercessão</strong><span>Princípios bíblicos para orar com fé, especificidade e autoridade espiritual</span></div></div>
+      <div class="chapter-item"><div class="chapter-num">03</div><div class="chapter-text"><strong>6 Orações Poderosas</strong><span>Orações prontas para abertura do coração, proteção, restauração e declaração de fé</span></div></div>
+      <div class="chapter-item"><div class="chapter-num">04</div><div class="chapter-text"><strong>10 Dicas Práticas</strong><span>Como agir no dia a dia para reconquistar seu filho para a fé sem afastá-lo mais</span></div></div>
+      <div class="chapter-item"><div class="chapter-num">05</div><div class="chapter-text"><strong>O que NÃO Fazer</strong><span>Erros comuns que afastam ainda mais — e como evitá-los com graça e sabedoria</span></div></div>
+      <div class="chapter-item"><div class="chapter-num">06</div><div class="chapter-text"><strong>Versículos para se Agarrar</strong><span>Promessas bíblicas para declarar todos os dias com fé inabalável</span></div></div>
+      <div class="chapter-item"><div class="chapter-num">07</div><div class="chapter-text"><strong>Testemunhos Reais</strong><span>Histórias de pais que oraram por anos e viram Deus agir de forma extraordinária</span></div></div>
+      <div class="chapter-item"><div class="chapter-num">08</div><div class="chapter-text"><strong>Plano de 30 Dias</strong><span>Um dia de cada vez: tema, foco e direção de oração para cada dia do mês</span></div></div>
+    </div>
+  </div>
+</div>
+
+<div class="testimonials-bg">
+  <div class="testimonials-inner">
+    <p class="section-label">Testemunhos</p>
+    <h2>Deus ouviu as orações<br>desses <em>pais e avós</em></h2>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <blockquote>"Orei por meu filho por 14 anos. Houve momentos em que pensei que Deus não estava ouvindo. Hoje meu filho lidera um grupo de jovens na mesma igreja da qual ele fugiu aos 19 anos."</blockquote>
+        <div class="testi-author">Maria, 67 anos</div>
+        <div class="testi-city">Rio de Janeiro</div>
+      </div>
+      <div class="testi-card">
+        <blockquote>"Eu nunca a afastei, nunca parei de convidá-la para o almoço de domingo. Um dia ela chegou chorando e pediu para eu orar com ela. Hoje ela é líder de mulheres da nossa congregação."</blockquote>
+        <div class="testi-author">Seu Francisco, 72 anos</div>
+        <div class="testi-city">Belo Horizonte</div>
+      </div>
+      <div class="testi-card">
+        <blockquote>"Aprendi que minha função não era converter meu filho — era amá-lo. Quando parei de lutar e comecei a confiar, meses depois ele mesmo veio me dizer que queria voltar para Deus."</blockquote>
+        <div class="testi-author">Tereza, 74 anos</div>
+        <div class="testi-city">São Paulo</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section>
+  <p class="section-label">O que você recebe</p>
+  <h2>Tudo por <em>R$ 19,90</em><br>com acesso imediato</h2>
+  <ul class="bonus-list">
+    <li><span><strong>Ebook completo "De Volta ao Pai"</strong> — 8 capítulos com todo o conteúdo espiritual e prático</span></li>
+    <li><span><strong>6 orações prontas para usar</strong> — com espaço para o nome do seu filho em cada uma</span></li>
+    <li><span><strong>Plano de 30 Dias de Intercessão</strong> — um tema de oração para cada dia do mês</span></li>
+    <li><span><strong>10 dicas práticas</strong> baseadas em princípios bíblicos testados por pais reais</span></li>
+    <li><span><strong>Lista de versículos</strong> para declarar todos os dias sobre a vida do seu filho</span></li>
+    <li><span><strong>Acesso vitalício</strong> — baixe e guarde para sempre no seu celular ou computador</span></li>
+  </ul>
+</section>
+
+<div class="cta-section">
+  <h2>Não desista do seu filho.<br>Deus ainda não desistiu.</h2>
+  <p class="lead">O mesmo Deus que ouviu Ana clamando por Samuel ouve cada oração que você faz pelo seu filho hoje. Dê o próximo passo agora.</p>
+  <div class="price-block">
+    <div class="price-from">De R$ 47,00</div>
+    <div class="price-main"><sup>R$</sup>19<sup>,90</sup></div>
+    <div class="price-note">Pagamento único · Acesso imediato · Para sempre</div>
+  </div>
+  <a href="SEU_LINK_CAKTO_AQUI" class="btn-main">SIM, QUERO O GUIA AGORA</a>
+  <div class="guarantee">
+    <div class="guarantee-icon">🛡</div>
+    <div class="guarantee-text">
+      <strong>Garantia de 7 dias</strong>
+      Se não gostar por qualquer motivo, devolvemos 100% do seu dinheiro.
+    </div>
+  </div>
+</div>
+
+<section>
+  <p class="section-label">Dúvidas frequentes</p>
+  <h2>Perguntas que<br>as pessoas fazem</h2>
+  <div class="faq-list">
+    <div class="faq-item">
+      <div class="faq-q">Como vou receber o ebook?</div>
+      <div class="faq-a">Após a confirmação do pagamento, você receberá o acesso imediatamente por e-mail. É só baixar e começar a ler no celular, tablet ou computador.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">O pagamento é seguro?</div>
+      <div class="faq-a">Sim! O pagamento é processado pela plataforma Cakto, 100% segura, com criptografia e proteção de dados.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">E se eu não gostar?</div>
+      <div class="faq-a">Você tem 7 dias de garantia incondicional. Basta solicitar o reembolso e devolvemos 100% do valor, sem perguntas.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Para quem é esse guia?</div>
+      <div class="faq-a">Para pais, mães e avós que têm filhos ou netos afastados da fé e desejam interceder com mais direção, fé e ferramentas práticas baseadas na Palavra de Deus.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Precisa ter conhecimento bíblico avançado?</div>
+      <div class="faq-a">Não! O guia foi escrito de forma simples, acessível e direta. Qualquer pessoa com fé e amor pelo filho consegue acompanhar e aplicar tudo o que está no guia.</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="gold-text">De Volta ao Pai</span>
+  <p>© 2025 · Todos os direitos reservados · Guia de Oração e Intercessão</p>
+</footer>
+
+</body>
+</html>
